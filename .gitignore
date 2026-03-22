@@ -30,4 +30,21 @@ build/
 !**/src/test/**/build/
 
 ### VS Code ###
-.vscode/
+.vscode/   
+# Java
+target/
+*.class
+
+# Node
+node_modules/
+build/
+
+# Env
+.env
+
+# IntelliJ
+.idea/
+*.iml
+
+# OS
+.DS_Store
